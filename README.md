@@ -82,6 +82,9 @@ output/sample_output.json
 Demo explanation will be provided in demo folder.
 
 ---
+<img width="1594" height="956" alt="Screenshot 2025-12-26 004058" src="https://github.com/user-attachments/assets/883160b6-5526-4e0b-8195-d913cd22c0b1" />
+<img width="1436" height="971" alt="Screenshot 2025-12-26 004116" src="https://github.com/user-attachments/assets/d1de0180-6ee4-46d8-90aa-552ad0881fb1" />
+
 
 ## Author
 Assignment submission for Pulsegen Technologies
